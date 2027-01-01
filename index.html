@@ -5,6 +5,12 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <meta name="description" content="Muhammad Gul Freelance Team offering IT Support, AI, Web Development, ERP, Networking, Graphic Design, Video Animation, and Digital Solutions.">
     <title>Muhammad Gul Freelance Team | Digital Solutions</title>
+    <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%232563eb'/%3E%3Ctext x='32' y='43' font-family='Arial,sans-serif' font-size='30' font-weight='700' text-anchor='middle' fill='white'%3EMG%3C/text%3E%3C/svg%3E">
+    <meta property="og:type" content="website">
+    <meta property="og:title" content="Muhammad Gul Freelance Team | Digital Solutions">
+    <meta property="og:description" content="IT support, AI, web development, ERP, networking and design services from a freelance team in Riyadh.">
+    <meta property="og:url" content="https://muhammadgull.github.io/muhammadgul.github.io/">
+    <meta property="og:image" content="https://muhammadgull.github.io/muhammadgul.github.io/images/gul.jpg">
     <!-- Fonts -->
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -41,6 +47,7 @@
 
         html {
             scroll-behavior: smooth;
+            scroll-padding-top: 90px; /* keep section titles clear of the fixed header */
         }
 
         body {
@@ -685,28 +692,13 @@
             width: 20px;
         }
 
-        .social-links {
-            display: flex;
-            gap: 1rem;
-            margin-top: 2rem;
-        }
-
-        .social-links a {
-            display: inline-flex;
-            align-items: center;
-            justify-content: center;
-            width: 45px;
-            height: 45px;
-            background-color: var(--primary);
-            color: var(--white);
-            border-radius: 50%;
+        .contact-info a {
+            color: inherit;
             text-decoration: none;
-            transition: var(--transition);
         }
 
-        .social-links a:hover {
-            background-color: var(--primary-dark);
-            transform: translateY(-3px);
+        .contact-info a:hover {
+            color: var(--primary);
         }
 
         /* Footer */
@@ -1005,7 +997,7 @@
             </article>
             <!-- Team Member 8 -->
             <article class="team-member">
-                <img src="images/asim.PNG" alt="Muhammad Asim">
+                <img src="images/asim.png" alt="Muhammad Asim">
                 <h3>Muhammad Asim</h3>
                 <p class="role">IT Support & Data Management</p>
                 <p class="skills">IT Support, ERP Support, Data Entry & Analysis</p>
@@ -1035,7 +1027,7 @@
 <section id="cv">
     <div class="container">
         <h2>Team CVs & Profiles</h2>
-        <p class="section-subtitle">Download our team members' CVs to learn more about their qualifications, experience, and expertise.</p>
+        <p class="section-subtitle">Request our team members' CVs to learn more about their qualifications, experience, and expertise.</p>
         
         <div class="cv-download-section">
             <div class="row">
@@ -1044,8 +1036,8 @@
                         <h4>Muhammad Gul</h4>
                         <p class="role mb-2">AI Specialist & IT Support Lead</p>
                         <p class="skills mb-3">8+ years experience in AI, IT Infrastructure, Project Management</p>
-                        <a href="#" class="cv-download-btn" onclick="downloadCV('Muhammad Gul')">
-                            <i class="fas fa-download"></i> Download CV
+                        <a href="https://wa.me/966537596560?text=Hello%2C%20I%20would%20like%20to%20request%20Muhammad%20Gul%27s%20CV." class="cv-download-btn" target="_blank" rel="noopener">
+                            <i class="fab fa-whatsapp"></i> Request CV
                         </a>
                     </div>
                 </div>
@@ -1054,8 +1046,8 @@
                         <h4>Imad Uddin</h4>
                         <p class="role mb-2">Full Stack Developer & ERP Specialist</p>
                         <p class="skills mb-3">Expert in Odoo, SAP, NetSuite ERP Implementation</p>
-                        <a href="#" class="cv-download-btn" onclick="downloadCV('Imad Uddin')">
-                            <i class="fas fa-download"></i> Download CV
+                        <a href="https://wa.me/966537596560?text=Hello%2C%20I%20would%20like%20to%20request%20Imad%20Uddin%27s%20CV." class="cv-download-btn" target="_blank" rel="noopener">
+                            <i class="fab fa-whatsapp"></i> Request CV
                         </a>
                     </div>
                 </div>
@@ -1064,8 +1056,8 @@
                         <h4>Azan</h4>
                         <p class="role mb-2">IT Support & Software QA Engineer</p>
                         <p class="skills mb-3">Remote IT Support, QA Testing, Troubleshooting</p>
-                        <a href="#" class="cv-download-btn" onclick="downloadCV('Azan')">
-                            <i class="fas fa-download"></i> Download CV
+                        <a href="https://wa.me/966537596560?text=Hello%2C%20I%20would%20like%20to%20request%20Azan%27s%20CV." class="cv-download-btn" target="_blank" rel="noopener">
+                            <i class="fab fa-whatsapp"></i> Request CV
                         </a>
                     </div>
                 </div>
@@ -1074,8 +1066,8 @@
                         <h4>Sikandar Hayat</h4>
                         <p class="role mb-2">ERP Implementation Specialist</p>
                         <p class="skills mb-3">Business Process Optimization, ERP Deployment</p>
-                        <a href="#" class="cv-download-btn" onclick="downloadCV('Sikandar Hayat')">
-                            <i class="fas fa-download"></i> Download CV
+                        <a href="https://wa.me/966537596560?text=Hello%2C%20I%20would%20like%20to%20request%20Sikandar%20Hayat%27s%20CV." class="cv-download-btn" target="_blank" rel="noopener">
+                            <i class="fab fa-whatsapp"></i> Request CV
                         </a>
                     </div>
                 </div>
@@ -1084,8 +1076,8 @@
                         <h4>Zeshan Alam</h4>
                         <p class="role mb-2">SEO & Social Media Expert</p>
                         <p class="skills mb-3">Digital Strategy, SEO, Social Media Marketing</p>
-                        <a href="#" class="cv-download-btn" onclick="downloadCV('Zeshan Alam')">
-                            <i class="fas fa-download"></i> Download CV
+                        <a href="https://wa.me/966537596560?text=Hello%2C%20I%20would%20like%20to%20request%20Zeshan%20Alam%27s%20CV." class="cv-download-btn" target="_blank" rel="noopener">
+                            <i class="fab fa-whatsapp"></i> Request CV
                         </a>
                     </div>
                 </div>
@@ -1094,8 +1086,8 @@
                         <h4>Nadeem Khan</h4>
                         <p class="role mb-2">Gaming & Esports IT Specialist</p>
                         <p class="skills mb-3">Gaming IT Support, Esports Networking, Hardware Optimization</p>
-                        <a href="#" class="cv-download-btn" onclick="downloadCV('Nadeem Khan')">
-                            <i class="fas fa-download"></i> Download CV
+                        <a href="https://wa.me/966537596560?text=Hello%2C%20I%20would%20like%20to%20request%20Nadeem%20Khan%27s%20CV." class="cv-download-btn" target="_blank" rel="noopener">
+                            <i class="fab fa-whatsapp"></i> Request CV
                         </a>
                     </div>
                 </div>
@@ -1104,8 +1096,8 @@
                         <h4>Mukhtiar</h4>
                         <p class="role mb-2">Networking & CCTV Specialist</p>
                         <p class="skills mb-3">IT Support, Networking, AI Security Cameras</p>
-                        <a href="#" class="cv-download-btn" onclick="downloadCV('Mukhtiar')">
-                            <i class="fas fa-download"></i> Download CV
+                        <a href="https://wa.me/966537596560?text=Hello%2C%20I%20would%20like%20to%20request%20Mukhtiar%27s%20CV." class="cv-download-btn" target="_blank" rel="noopener">
+                            <i class="fab fa-whatsapp"></i> Request CV
                         </a>
                     </div>
                 </div>
@@ -1114,8 +1106,8 @@
                         <h4>Muhammad Asim</h4>
                         <p class="role mb-2">IT Support & Data Management</p>
                         <p class="skills mb-3">ERP Support, Data Entry, Technical Support</p>
-                        <a href="#" class="cv-download-btn" onclick="downloadCV('Muhammad Asim')">
-                            <i class="fas fa-download"></i> Download CV
+                        <a href="https://wa.me/966537596560?text=Hello%2C%20I%20would%20like%20to%20request%20Muhammad%20Asim%27s%20CV." class="cv-download-btn" target="_blank" rel="noopener">
+                            <i class="fab fa-whatsapp"></i> Request CV
                         </a>
                     </div>
                 </div>
@@ -1124,8 +1116,8 @@
                         <h4>Asghar Khan</h4>
                         <p class="role mb-2">WordPress Developer & Graphic Designer</p>
                         <p class="skills mb-3">WordPress Development, Web Design, Graphic Design</p>
-                        <a href="#" class="cv-download-btn" onclick="downloadCV('Asghar Khan')">
-                            <i class="fas fa-download"></i> Download CV
+                        <a href="https://wa.me/966537596560?text=Hello%2C%20I%20would%20like%20to%20request%20Asghar%20Khan%27s%20CV." class="cv-download-btn" target="_blank" rel="noopener">
+                            <i class="fab fa-whatsapp"></i> Request CV
                         </a>
                     </div>
                 </div>
@@ -1134,8 +1126,8 @@
                         <h4>Muhammad Mohammad</h4>
                         <p class="role mb-2">Content Writer & Strategist</p>
                         <p class="skills mb-3">Content Writing, Copywriting, Digital Content Strategy</p>
-                        <a href="#" class="cv-download-btn" onclick="downloadCV('Muhammad Mohammad')">
-                            <i class="fas fa-download"></i> Download CV
+                        <a href="https://wa.me/966537596560?text=Hello%2C%20I%20would%20like%20to%20request%20Muhammad%20Mohammad%27s%20CV." class="cv-download-btn" target="_blank" rel="noopener">
+                            <i class="fab fa-whatsapp"></i> Request CV
                         </a>
                     </div>
                 </div>
@@ -1418,25 +1410,20 @@
         <h2>Contact Us</h2>
         <p class="section-subtitle">Get in touch for projects, collaborations, or inquiries. We're ready to help transform your business.</p>
         <div class="contact-wrapper">
-            <form action="#" method="POST" class="contact-form">
-                <input type="text" name="name" placeholder="Full Name" required>
-                <input type="email" name="email" placeholder="Email Address" required>
-                <input type="text" name="subject" placeholder="Subject" required>
-                <textarea name="message" rows="5" placeholder="Your Message" required></textarea>
-                <button type="submit" class="btn primary-btn">Send Message</button>
+            <form class="contact-form">
+                <input type="text" name="name" placeholder="Full Name" aria-label="Full Name" required>
+                <input type="email" name="email" placeholder="Email Address" aria-label="Email Address" required>
+                <input type="text" name="subject" placeholder="Subject" aria-label="Subject" required>
+                <textarea name="message" rows="5" placeholder="Your Message" aria-label="Your Message" required></textarea>
+                <button type="submit" value="whatsapp" class="btn primary-btn">Send via WhatsApp</button>
+                <button type="submit" value="email" class="btn secondary-btn">Send via Email</button>
             </form>
             <div class="contact-info">
-                <p><i class="fas fa-envelope"></i> mgulksa1@gmail.com</p>
-                <p><i class="fas fa-phone"></i> +966 53 759 6560</p>
+                <p><i class="fas fa-envelope"></i> <a href="mailto:mgulksa1@gmail.com">mgulksa1@gmail.com</a></p>
+                <p><i class="fas fa-phone"></i> <a href="tel:+966537596560">+966 53 759 6560</a></p>
                 <p><i class="fas fa-map-marker-alt"></i> Riyadh, Saudi Arabia</p>
                 <p><i class="fas fa-clock"></i> Sunday - Thursday: 9 AM - 6 PM</p>
                 <p>Ready to start your project? Contact us today for a free consultation and quote.</p>
-                <div class="social-links">
-                    <a href="#"><i class="fab fa-linkedin-in"></i></a>
-                    <a href="#"><i class="fab fa-twitter"></i></a>
-                    <a href="#"><i class="fab fa-instagram"></i></a>
-                    <a href="#"><i class="fab fa-youtube"></i></a>
-                </div>
             </div>
         </div>
     </div>
@@ -1481,19 +1468,22 @@
         });
     });
     
-    // Form submission (for demo purposes only)
+    // Contact form: open WhatsApp or the visitor's email app with the message filled in
     const contactForm = document.querySelector('.contact-form');
     contactForm.addEventListener('submit', (e) => {
         e.preventDefault();
-        alert('Thank you for your message! We will get back to you soon.');
-        contactForm.reset();
+        const data = new FormData(contactForm);
+        const subject = data.get('subject');
+        const body = `Name: ${data.get('name')}\nEmail: ${data.get('email')}\n\n${data.get('message')}`;
+
+        if (e.submitter && e.submitter.value === 'email') {
+            window.location.href = `mailto:mgulksa1@gmail.com?subject=${encodeURIComponent(subject)}&body=${encodeURIComponent(body.replace(/\r?\n/g, '\r\n'))}`;
+        } else {
+            const url = `https://wa.me/966537596560?text=${encodeURIComponent(`Subject: ${subject}\n${body}`)}`;
+            // Fall back to the same tab if the browser blocks the new one
+            if (!window.open(url, '_blank')) window.location.href = url;
+        }
     });
-    
-    // CV Download Function
-    function downloadCV(memberName) {
-        alert(`Thank you for your interest in ${memberName}'s CV. In a live environment, this would download the CV file.\n\nFor now, please email mgulksa1@gmail.com to request CVs.`);
-        return false;
-    }
     
     // WhatsApp button interaction
     const whatsappBtn = document.querySelector('.whatsapp-btn');
